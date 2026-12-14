@@ -26,17 +26,15 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim. **R
 - 🔭 Şu an **RoadWatch** bitirme projesi üzerinde çalışıyorum: YOLO ile yol hasarı tespiti + GPS haritalama
 - ⚽ **SAHA** ile halı saha videolarından yapay zeka destekli oyuncu takibi (TÜBİTAK 2209-A başvurusu)
 - 📱 **Tabu Okulu** uygulamam Google Play'de yayında
+- 👨‍🏫 T3 Vakfı'nda gönüllü eğitmen olarak kodlama ve çip tasarımı eğitimi verdim
 - 🤝 Staj, iş birliği ve açık kaynak projelere açığım
 
 ---
 
 ## 💼 Deneyim
 
-| Rol | Kurum | Tarih | Öne çıkanlar |
-|---|---|---|---|
-| **Veri Analizi Stajyeri** | Narveri Eğitim Bilişim | Tem – Ağu 2026 | **176.000+** makalelik akademik arama sistemi · Pandas / NumPy ile veri temizleme · indeksleme ve ilgi sıralaması · REST API |
-| **Yazılım Geliştirme Stajyeri** | SIA Teknoloji | Haz – Eyl 2025 | Toplantı rapor sistemi *Beeting*: React.js arayüz, Node.js backend · OpenAI + Gemini **fallback** yapay zeka modülü (speech-to-text, özet, analiz) · React Native + Firebase |
-| **Gönüllü Eğitmen & Bursiyer** | T3 Vakfı | Oca 2024 – Eyl 2025 | Ortaokul ve lise öğrencilerine kodlama ve çip tasarımı eğitimi |
+- 💼 **Veri Analizi Stajyeri** · Narveri Eğitim Bilişim · 2026 — 176.000+ makalelik akademik arama sistemi (Python, Pandas, REST API)
+- 💼 **Yazılım Geliştirme Stajyeri** · SIA Teknoloji · 2025 — *Beeting*: React + Node.js, OpenAI/Gemini yapay zeka modülü, React Native
 
 ---
 
