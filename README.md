@@ -16,45 +16,50 @@
   <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Elaz%C4%B1%C4%9F-1b2838?style=flat-square" alt="Konum"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93_F%C4%B1rat_%C3%9Cniversitesi-1b2838?style=flat-square" alt="Üniversite"/>
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_Staj_%26_i%C5%9F_birli%C4%9Fine_a%C3%A7%C4%B1k-2ea043?style=flat-square" alt="Açık"/>
+</p>
 
 ## 👨‍💻 Hakkımda
 
-Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim. **React, React Native ve Node.js** ile web ve mobil uygulamalar, **Python ve YOLO** ile bilgisayarlı görü sistemleri geliştiriyorum.
+Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim (GNO 3,07). **React, React Native ve Node.js** ile web ve mobil uygulamalar, **Python ve YOLO** ile bilgisayarlı görü sistemleri geliştiriyorum. Fikirden yayına kadar uçtan uca ürün çıkarmayı seviyorum.
 
-- 🎓 **Fırat Üniversitesi** · Yazılım Mühendisliği · 2023 – 2027 · GNO 3,07
-- 🔭 Şu an **RoadWatch** bitirme projesi üzerinde çalışıyorum: YOLO ile yol hasarı tespiti + GPS haritalama
-- ⚽ **SAHA** ile halı saha videolarından yapay zeka destekli oyuncu takibi (TÜBİTAK 2209-A başvurusu)
-- 📱 **Tabu Okulu** uygulamam Google Play'de yayında
+- 🔭 Şu an: yol hasarı tespiti yapan bitirme projem **RoadWatch** üzerinde çalışıyorum
 - 👨‍🏫 T3 Vakfı'nda gönüllü eğitmen olarak kodlama ve çip tasarımı eğitimi verdim
-- 🤝 Staj, iş birliği ve açık kaynak projelere açığım
 
----
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>176K+</h2><sub>makale indekslenen<br/>arama sistemi</sub></td>
+    <td align="center" width="25%"><h2>0,857</h2><sub>YOLOv8 top modeli<br/>mAP50</sub></td>
+    <td align="center" width="25%"><h2>9.000+</h2><sub>kartlık eğitsel oyun<br/>Google Play'de</sub></td>
+    <td align="center" width="25%"><h2>2</h2><sub>yazılım ve<br/>veri stajı</sub></td>
+  </tr>
+</table>
 
 ## 💼 Deneyim
 
-- 💼 **Veri Analizi Stajyeri** · Narveri Eğitim Bilişim · 2026 — 176.000+ makalelik akademik arama sistemi (Python, Pandas, REST API)
-- 💼 **Yazılım Geliştirme Stajyeri** · SIA Teknoloji · 2025 — *Beeting*: React + Node.js, OpenAI/Gemini yapay zeka modülü, React Native
-
----
+- **Veri Analizi Stajyeri** · Narveri Eğitim Bilişim · 2026 — 176.000+ makalelik akademik arama sistemi (Python, Pandas, REST API)
+- **Yazılım Geliştirme Stajyeri** · SIA Teknoloji · 2025 — *Beeting*: React + Node.js, OpenAI/Gemini yapay zeka modülü, React Native
 
 ## 🚀 Öne Çıkan Projeler
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛣️ <a href="https://github.com/hasandemirbag23/RoadWatch">RoadWatch</a></h3>
-      <sub><b>Bitirme projesi · devam ediyor</b></sub>
-      <p>Yapay zeka destekli yol hasarı tespiti ve GPS tabanlı akıllı haritalama. Çukur ve çatlakları YOLO ile tespit edip şiddetini değerlendirir, haritaya işler.</p>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=70&text=%F0%9F%9B%A3%EF%B8%8F%20RoadWatch&fontSize=26&fontColor=ffffff" width="100%" alt="RoadWatch"/>
+      <p><sub><b>Bitirme projesi · devam ediyor</b></sub><br/>
+      Yapay zeka destekli yol hasarı tespiti ve GPS tabanlı akıllı haritalama. Çukur ve çatlakları YOLO ile bulur, şiddetini değerlendirir, haritaya işler; sürücüleri mobil uygulamadan uyarır.</p>
       <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
     </td>
     <td width="50%" valign="top">
-      <h3>⚽ SAHA</h3>
-      <sub><b>TÜBİTAK 2209-A başvurusu · 3 kişilik ekip</b></sub>
-      <p>Halı saha kameralarından oyuncu kimliği, mesafe, hız ve ısı haritası çıkaran sistem; 10 maçta sınandı. YOLOv8 top modeli <b>mAP50: 0,857</b>.</p>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:134e5e,100:71b280&height=70&text=%E2%9A%BD%20SAHA&fontSize=26&fontColor=ffffff" width="100%" alt="SAHA"/>
+      <p><sub><b>TÜBİTAK 2209-A başvurusu · 3 kişilik ekip</b></sub><br/>
+      Halı saha kameralarından oyuncu kimliği, mesafe, hız ve ısı haritası çıkaran sistem; 10 maçta sınandı. Etiketsiz videodan veri üretip modeller eğittim (top modeli <b>mAP50: 0,857</b>).</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white"/>
@@ -63,17 +68,35 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim. **R
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://play.google.com/store/apps/details?id=com.tabuokulu">Tabu Okulu</a></h3>
-      <sub><b>Google Play'de yayında</b></sub>
-      <p>1–12. sınıf müfredatına uygun eğitsel kelime oyunu. 16 ders, 400+ ünite ve <b>9.000+ kart</b>; sınıf, ders ve üniteye göre filtreleme.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f7971e,100:ffd200&height=70&text=%F0%9F%93%9A%20Tabu%20Okulu&fontSize=26&fontColor=1b1b1b" width="100%" alt="Tabu Okulu"/></a>
+      <p><sub><b>Google Play'de yayında</b></sub><br/>
+      1–12. sınıf müfredatına uygun eğitsel kelime oyunu. 16 ders, 400+ ünite ve <b>9.000+ kart</b>; sınıf, ders ve üniteye göre filtreleme.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🫁 <a href="https://github.com/hasandemirbag23/sigara-akciger-solunum-risk">Solunum Risk Analizi</a></h3>
-      <sub><b>Makine öğrenmesi</b></sub>
-      <p>Sigara kullanımı ve akciğer ölçümleriyle solunum hastalığı risk analizi (NHANES verisi, Random Forest, XGBoost).</p>
+      <a href="https://github.com/hasandemirbag23/CampusConnect"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:4568dc,100:b06ab3&height=70&text=%F0%9F%8E%93%20CampusConnect&fontSize=26&fontColor=ffffff" width="100%" alt="CampusConnect"/></a>
+      <p><sub><b>Mobil uygulama · Code-23</b></sub><br/>
+      Kampüs etkinlikleri, topluluklar, ikinci el ilanlar ve mesajlaşma tek uygulamada. Firebase Auth, Firestore, Cloud Functions ve Storage ile.</p>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=70&text=%F0%9F%93%92%20Defter&fontSize=26&fontColor=ffffff" width="100%" alt="Defter"/>
+      <p><sub><b>Yerel RAG asistanı</b></sub><br/>
+      Tamamen çevrimdışı çalışan doküman asistanı. Notlarından ilgili bölümleri bulup yerel dil modeline verir, kaynak göstererek Türkçe yanıt üretir. PDF, DOCX ve OCR desteği.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hasandemirbag23/sigara-akciger-solunum-risk"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:cb356b,100:bd3f32&height=70&text=%F0%9F%AB%81%20Solunum%20Risk%20Analizi&fontSize=24&fontColor=ffffff" width="100%" alt="Solunum Risk Analizi"/></a>
+      <p><sub><b>Makine öğrenmesi</b></sub><br/>
+      Sigara kullanımı ve akciğer ölçümleriyle solunum hastalığı risk analizi. NHANES verisi üzerinde Random Forest ve XGBoost modelleri.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
       <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
@@ -82,31 +105,25 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim. **R
 </table>
 
 <details>
-<summary><b>Diğer projeler</b></summary>
+<summary><b>🎮 Diğer projeler</b></summary>
 <br/>
 
-- 🍳 [**RecipeHub**](https://github.com/hasandemirbag23/RecipeHub): React Native tarif ve yemek planlama uygulaması
-- 🤖 [**yerel-rag-asistani**](https://github.com/hasandemirbag23/yerel-rag-asistani): Yerel çalışan RAG asistanı (Python)
-- 🏙️ [**sehir-yonetim-api**](https://github.com/hasandemirbag23/sehir-yonetim-api): Akıllı şehir yönetim sistemi (Java)
 - 🏎️ [**3D-ARABA-OYUNU**](https://github.com/hasandemirbag23/3D-ARABA-OYUNU): Three.js ile 3D araba yarışı oyunu
 - ⚽ [**Futbol-Tabu-oyunu**](https://github.com/hasandemirbag23/Futbol-Tabu-oyunu): Zorluk modlu, skor tablolu futbol tabu oyunu
+- 🏙️ [**sehir-yonetim-api**](https://github.com/hasandemirbag23/sehir-yonetim-api): Akıllı şehir yönetim sistemi (Java)
 
 </details>
 
----
-
 ## 🛠️ Teknolojiler
 
-<p align="center"><b>Diller</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=js,ts,dart,python,java,c,cpp" alt="Diller"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,dart,python,java,c,cpp&theme=dark" alt="Diller"/><br/><sub>Diller</sub>
 </p>
-
-<p align="center"><b>Mobil & Web</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,redux,nodejs,fastapi,threejs" alt="Mobil ve Web"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,redux,nodejs,fastapi,threejs&theme=dark" alt="Mobil ve Web"/><br/><sub>Mobil & Web</sub>
 </p>
-
-<p align="center"><b>Veri, Yapay Zeka & Araçlar</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,postgres,firebase,git,github,postman" alt="Veri ve Araçlar"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,postgres,firebase,git,github,postman&theme=dark" alt="Veri ve Araçlar"/><br/><sub>Yapay Zeka, Veri & Araçlar</sub>
 </p>
 
 <p align="center">
@@ -119,8 +136,6 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim. **R
   <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square"/>
 </p>
-
----
 
 ## 📜 Eğitim & Sertifikalar
 
