@@ -22,22 +22,6 @@
   <img src="https://img.shields.io/badge/%F0%9F%9F%A2_Staj_%26_i%C5%9F_birli%C4%9Fine_a%C3%A7%C4%B1k-2ea043?style=flat-square" alt="Açık"/>
 </p>
 
-## 👨‍💻 Hakkımda
-
-Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim (GNO 3,07). **React, React Native ve Node.js** ile web ve mobil uygulamalar, **Python ve YOLO** ile bilgisayarlı görü sistemleri geliştiriyorum. Fikirden yayına kadar uçtan uca ürün çıkarmayı seviyorum.
-
-- 🔭 Şu an: yol hasarı tespiti yapan bitirme projem **RoadWatch** üzerinde çalışıyorum
-- 👨‍🏫 T3 Vakfı'nda gönüllü eğitmen olarak kodlama ve çip tasarımı eğitimi verdim
-
-<table>
-  <tr>
-    <td align="center" width="25%"><h2>176K+</h2><sub>makale indekslenen<br/>arama sistemi</sub></td>
-    <td align="center" width="25%"><h2>0,857</h2><sub>YOLOv8 top modeli<br/>mAP50</sub></td>
-    <td align="center" width="25%"><h2>9.000+</h2><sub>kartlık eğitsel oyun<br/>Google Play'de</sub></td>
-    <td align="center" width="25%"><h2>2</h2><sub>yazılım ve<br/>veri stajı</sub></td>
-  </tr>
-</table>
-
 ## 💼 Deneyim
 
 - **Veri Analizi Stajyeri** · Narveri Eğitim Bilişim · 2026 — 176.000+ makalelik akademik arama sistemi (Python, Pandas, REST API)
@@ -136,7 +120,7 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
 </table>
 </details>
 
-## 📚 Tabu Okulu: Google Play'den
+## 📚 Tabu Okulu
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-1.jpg" width="22%" alt="Ana ekran"/></a>
