@@ -117,6 +117,8 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
 
 ## 📚 Tabu Okulu
 
+1–12. sınıf müfredatına uygun, sınıfta takım halinde oynanan eğitsel bir kelime oyunu. Öğrenci, kartta yazan kavramı yasaklı kelimeleri kullanmadan takımına anlatmaya çalışıyor. 16 ders ve 400+ üniteye yayılan **9.000+ kartlık** içeriği sınıf, ders ve üniteye göre filtrelenebiliyor. **Flutter** ve **Firebase** ile tek başıma geliştirip Google Play'de yayınladım.
+
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-1.jpg" width="22%" alt="Ana ekran"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-2.jpg" width="22%" alt="Oyun ekranı"/></a>
