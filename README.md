@@ -57,8 +57,8 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim (GNO
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
     </td>
     <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:134e5e,100:71b280&height=70&text=%E2%9A%BD%20SAHA&fontSize=26&fontColor=ffffff" width="100%" alt="SAHA"/>
-      <p><sub><b>TÜBİTAK 2209-A başvurusu · 3 kişilik ekip</b></sub><br/>
+      <a href="#-saha-yakından-bakış"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:134e5e,100:71b280&height=70&text=%E2%9A%BD%20SAHA&fontSize=26&fontColor=ffffff" width="100%" alt="SAHA"/></a>
+      <p><sub><b>TÜBİTAK 2209-A başvurusu · 3 kişilik ekip · <a href="#-saha-yakından-bakış">ekran görüntüleri ↓</a></b></sub><br/>
       Halı saha kameralarından oyuncu kimliği, mesafe, hız ve ısı haritası çıkaran sistem; 10 maçta sınandı. Etiketsiz videodan veri üretip modeller eğittim (top modeli <b>mAP50: 0,857</b>).</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -100,6 +100,39 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim (GNO
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
       <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+## ⚽ SAHA: Yakından Bakış
+
+<p align="center">
+  <img src="assets/saha/saha-kapak.jpg" width="100%" alt="SAHA tanıtım sitesi"/>
+</p>
+
+Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmadan maç istatistiği çıkaran sistem. Web prototipini **Next.js, React ve TypeScript** ile geliştirdim. Model tarafında etiketsiz videodan veri üretip **YOLOv8** top tespiti ve **DINOv2** kişi tanıma modellerini eğittim.
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <img src="assets/saha/saha-nasil-calisir.gif" width="100%" alt="Nasıl çalışır animasyonu"/>
+      <p align="center"><sub><b>Nasıl çalışır:</b> köşe kamerası → yapay zeka takibi → oyuncu profili</sub></p>
+    </td>
+    <td width="45%" valign="top">
+      <img src="assets/saha/saha-mini-harita.gif" width="100%" alt="Mini harita oynatma"/>
+      <p align="center"><sub><b>Mini harita:</b> gerçek bir maçtan çıkarılan oyuncu konumları</sub></p>
+      <img src="assets/saha/saha-isi-haritalari.png" width="100%" alt="Takım ısı haritaları"/>
+      <p align="center"><sub><b>Isı haritaları:</b> iki takımın 47 dakikalık yerleşimi</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="top">
+      <img src="assets/saha/saha-uygulama.jpg" width="100%" alt="Mobil uygulama ekranları"/>
+      <p align="center"><sub><b>Uygulama:</b> maç özeti, kendini seçme ve maç bulma ekranları</sub></p>
+    </td>
+    <td width="45%" valign="top">
+      <img src="assets/saha/saha-taktik-tahtasi.jpg" width="100%" alt="Canlı taktik tahtası"/>
+      <p align="center"><sub><b>Canlı taktik tahtası:</b> oyuncu bazında mesafe ve hız</sub></p>
     </td>
   </tr>
 </table>
