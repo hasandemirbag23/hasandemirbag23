@@ -22,11 +22,6 @@
   <img src="https://img.shields.io/badge/%F0%9F%9F%A2_Staj_%26_i%C5%9F_birli%C4%9Fine_a%C3%A7%C4%B1k-2ea043?style=flat-square" alt="Açık"/>
 </p>
 
-## 💼 Deneyim
-
-- **Veri Analizi Stajyeri** · Narveri Eğitim Bilişim · 2026 — 176.000+ makalelik akademik arama sistemi (Python, Pandas, REST API)
-- **Yazılım Geliştirme Stajyeri** · SIA Teknoloji · 2025 — *Beeting*: React + Node.js, OpenAI/Gemini yapay zeka modülü, React Native
-
 ## 🚀 Öne Çıkan Projeler
 
 <table>
@@ -52,8 +47,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f7971e,100:ffd200&height=70&text=%F0%9F%93%9A%20Tabu%20Okulu&fontSize=26&fontColor=1b1b1b" width="100%" alt="Tabu Okulu"/></a>
-      <p><sub><b>Google Play'de yayında</b></sub><br/>
+      <a href="#-tabu-okulu"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f7971e,100:ffd200&height=70&text=%F0%9F%93%9A%20Tabu%20Okulu&fontSize=26&fontColor=1b1b1b" width="100%" alt="Tabu Okulu"/></a>
+      <p><sub><b>Google Play'de yayında · <a href="#-tabu-okulu">ekran görüntüleri ↓</a></b></sub><br/>
       1–12. sınıf müfredatına uygun eğitsel kelime oyunu. 16 ders, 400+ ünite ve <b>9.000+ kart</b>; sınıf, ders ve üniteye göre filtreleme.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
@@ -165,12 +160,6 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
   <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square"/>
 </p>
-
-## 📜 Eğitim & Sertifikalar
-
-- 🎓 **Yazılım Mühendisliği (Lisans)**, Fırat Üniversitesi · 2023 – 2027 (beklenen)
-- 📱 **React Native Mobil Uygulama Geliştirme Eğitimi**, Code-23 Fırat Yazılım Atölyesi · Mar – Tem 2026
-- 🌍 **Diller:** Türkçe (ana dil) · İngilizce (B1)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer"/>
