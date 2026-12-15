@@ -65,8 +65,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=70&text=%F0%9F%93%92%20Defter&fontSize=26&fontColor=ffffff" width="100%" alt="Defter"/>
-      <p><sub><b>Yerel RAG asistanı</b></sub><br/>
+      <a href="https://github.com/hasandemirbag23/yerel-rag-asistani"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=70&text=%F0%9F%93%92%20Defter&fontSize=26&fontColor=ffffff" width="100%" alt="Defter"/></a>
+      <p><sub><b>Yerel RAG asistanı · <a href="https://github.com/hasandemirbag23/yerel-rag-asistani">repo →</a></b></sub><br/>
       Tamamen çevrimdışı çalışan doküman asistanı. Notlarından ilgili bölümleri bulup yerel dil modeline verir, kaynak göstererek Türkçe yanıt üretir. PDF, DOCX ve OCR desteği.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
