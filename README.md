@@ -81,6 +81,19 @@
       <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hasandemirbag23/buro-06"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:141e30,100:243b55&height=70&text=%F0%9F%97%82%EF%B8%8F%20B%C3%9CRO%2006&fontSize=26&fontColor=ffffff" width="100%" alt="BÜRO 06"/></a>
+      <p><sub><b>3B polisiye oyun · <a href="https://github.com/hasandemirbag23/buro-06">repo →</a></b></sub><br/>
+      Ankara'da geçen soruşturma oyunu. Olay yerini incele, delil topla, sorguda doğru delili gösterip şüpheliyi itirafa götür. Beş dosya, veri odaklı sorgu motoru ve yüz animasyonlu 3B karakterler.</p>
+      <img src="https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GDScript-355570?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/hasandemirbag23/buro-06"><img src="assets/buro/olay-yeri.jpg" width="100%" alt="BÜRO 06 olay yeri"/></a>
+    </td>
+  </tr>
 </table>
 
 ## ⚽ SAHA: Yakından Bakış
