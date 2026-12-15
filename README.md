@@ -139,12 +139,10 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
 ## 📚 Tabu Okulu: Google Play'den
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tabuokulu">
-    <img src="assets/tabu/tabu-1.jpg" width="22%" alt="Ana ekran"/>&nbsp;
-    <img src="assets/tabu/tabu-2.jpg" width="22%" alt="Oyun ekranı"/>&nbsp;
-    <img src="assets/tabu/tabu-3.jpg" width="22%" alt="Konu seçimi"/>&nbsp;
-    <img src="assets/tabu/tabu-4.jpg" width="22%" alt="Maç sonu"/>
-  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-1.jpg" width="22%" alt="Ana ekran"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-2.jpg" width="22%" alt="Oyun ekranı"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-3.jpg" width="22%" alt="Konu seçimi"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="assets/tabu/tabu-4.jpg" width="22%" alt="Maç sonu"/></a>
 </p>
 
 <p align="center">
