@@ -106,11 +106,7 @@ Fırat Üniversitesi **Yazılım Mühendisliği** 4. sınıf öğrencisiyim (GNO
 
 ## ⚽ SAHA: Yakından Bakış
 
-<p align="center">
-  <img src="assets/saha/saha-kapak.jpg" width="100%" alt="SAHA tanıtım sitesi"/>
-</p>
-
-Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmadan maç istatistiği çıkaran sistem. Web prototipini **Next.js, React ve TypeScript** ile geliştirdim. Model tarafında etiketsiz videodan veri üretip **YOLOv8** top tespiti ve **DINOv2** kişi tanıma modellerini eğittim.
+Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmadan maç istatistiği çıkaran sistem. Web prototipini **Next.js, React ve TypeScript** ile geliştirdim; etiketsiz videodan veri üretip **YOLOv8** top tespiti ve **DINOv2** kişi tanıma modellerini eğittim.
 
 <table>
   <tr>
@@ -121,21 +117,24 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
     <td width="45%" valign="top">
       <img src="assets/saha/saha-mini-harita.gif" width="100%" alt="Mini harita oynatma"/>
       <p align="center"><sub><b>Mini harita:</b> gerçek bir maçtan çıkarılan oyuncu konumları</sub></p>
-      <img src="assets/saha/saha-isi-haritalari.png" width="100%" alt="Takım ısı haritaları"/>
-      <p align="center"><sub><b>Isı haritaları:</b> iki takımın 47 dakikalık yerleşimi</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="55%" valign="top">
-      <img src="assets/saha/saha-uygulama.jpg" width="100%" alt="Mobil uygulama ekranları"/>
-      <p align="center"><sub><b>Uygulama:</b> maç özeti, kendini seçme ve maç bulma ekranları</sub></p>
-    </td>
-    <td width="45%" valign="top">
-      <img src="assets/saha/saha-taktik-tahtasi.jpg" width="100%" alt="Canlı taktik tahtası"/>
-      <p align="center"><sub><b>Canlı taktik tahtası:</b> oyuncu bazında mesafe ve hız</sub></p>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>📸 Daha fazla ekran görüntüsü</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/saha/saha-kapak.jpg" width="100%" alt="Tanıtım sitesi"/><p align="center"><sub>Tanıtım sitesi</sub></p></td>
+    <td width="50%"><img src="assets/saha/saha-taktik-tahtasi.jpg" width="100%" alt="Canlı taktik tahtası"/><p align="center"><sub>Canlı taktik tahtası: oyuncu bazında mesafe ve hız</sub></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/saha/saha-uygulama.jpg" width="100%" alt="Mobil uygulama"/><p align="center"><sub>Uygulama: maç özeti, kendini seçme, maç bulma</sub></p></td>
+    <td width="50%"><img src="assets/saha/saha-isi-haritalari.png" width="100%" alt="Isı haritaları"/><p align="center"><sub>İki takımın ısı haritaları</sub></p></td>
+  </tr>
+</table>
+</details>
 
 <details>
 <summary><b>🎮 Diğer projeler</b></summary>
