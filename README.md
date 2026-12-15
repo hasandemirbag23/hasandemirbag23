@@ -84,7 +84,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasandemirbag23/buro-06"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:141e30,100:243b55&height=70&text=%F0%9F%97%82%EF%B8%8F%20B%C3%9CRO%2006&fontSize=26&fontColor=ffffff" width="100%" alt="BÜRO 06"/></a>
-      <p><sub><b>3B polisiye oyun · <a href="https://github.com/hasandemirbag23/buro-06">repo →</a></b></sub><br/>
+      <p><sub><b>3B polisiye oyun · <a href="https://github.com/hasandemirbag23/buro-06">repo →</a> · <a href="#-büro-06">ekran görüntüleri ↓</a></b></sub><br/>
       Ankara'da geçen soruşturma oyunu. Olay yerini incele, delil topla, sorguda doğru delili gösterip şüpheliyi itirafa götür. Beş dosya, veri odaklı sorgu motoru ve yüz animasyonlu 3B karakterler.</p>
       <img src="https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white"/>
       <img src="https://img.shields.io/badge/GDScript-355570?style=flat-square"/>
@@ -142,6 +142,17 @@ Halı sahaların mevcut köşe kameralarından, oyunculara hiçbir cihaz takmada
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.tabuokulu"><img src="https://img.shields.io/badge/Google_Play'de_indir-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play'de indir"/></a>
 </p>
+
+## 🔎 BÜRO 06
+
+Ankara'da geçen, üçüncü şahıs 3B bir polisiye oyun. Büroda dosya açılıyor, olay yerinde deliller toplanıyor, sorgu odasında doğru delili doğru anda gösterip şüpheliyi itirafa götürüyorsun. Beş dosyanın her biri tek bir JSON'dan okunuyor; şüphelinin stres ve nabız değeri yüz animasyonuna ve duruşuna yansıyor. **Godot 4** ve **GDScript** ile geliştiriyorum.
+
+<p align="center">
+  <a href="https://github.com/hasandemirbag23/buro-06"><img src="assets/buro/buro.jpg" width="32%" alt="Büro"/></a>
+  <a href="https://github.com/hasandemirbag23/buro-06"><img src="assets/buro/sorgu.jpg" width="32%" alt="Sorgu odası"/></a>
+  <a href="https://github.com/hasandemirbag23/buro-06"><img src="assets/buro/ankara-gece.jpg" width="32%" alt="Gece Ankara"/></a>
+</p>
+<p align="center"><sub>Büro · Sorgu odası · Gece Ankara</sub></p>
 
 <details>
 <summary><b>🎮 Diğer projeler</b></summary>
